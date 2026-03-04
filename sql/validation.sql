@@ -1,0 +1,1 @@
+SELECT * FROM netflix_processed LIMIT 10;
